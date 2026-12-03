@@ -143,7 +143,7 @@ h2 {
     margin-bottom: 12px;
 }
 
-/* --- FEIJOADA --- */
+/* --- FEIJOADA (COM BORDA NEON VERDE) --- */
 .feijoada {
     margin-top: 20px;
 }
@@ -153,7 +153,21 @@ h2 {
     max-width: 900px;
     height: auto;
     border-radius: 12px;
-    box-shadow: 0px 6px 18px rgba(22, 66, 44, 0.25);
+    border: 3px solid #25d366;
+    box-shadow: 0 0 12px rgba(37, 211, 102, 0.75),
+                0 0 28px rgba(37, 211, 102, 0.45);
+    animation: pulsoNeonVerde 2s infinite alternate;
+}
+
+@keyframes pulsoNeonVerde {
+    0% {
+        box-shadow: 0 0 10px rgba(37, 211, 102, 0.6),
+                    0 0 20px rgba(37, 211, 102, 0.3);
+    }
+    100% {
+        box-shadow: 0 0 18px rgba(37, 211, 102, 0.95),
+                    0 0 36px rgba(37, 211, 102, 0.6);
+    }
 }
 
 .btn-whats {
@@ -301,7 +315,7 @@ h2 {
     margin-top: 6px;
 }
 
-/* --- ENCOMENDAS E BOTÕES DE CONTATO --- */
+/* --- ENCOMENDAS (COM BORDA NEON AMARELA) E BOTÕES DE CONTATO --- */
 .encomendas {
     padding-bottom: 15px;
     text-align: center;
@@ -312,7 +326,21 @@ h2 {
     max-width: 900px;
     height: auto;
     border-radius: 12px;
-    box-shadow: 0px 8px 18px rgba(230, 184, 92, 0.45);
+    border: 3px solid #f5b82e;
+    box-shadow: 0 0 12px rgba(245, 184, 46, 0.8),
+                0 0 28px rgba(245, 184, 46, 0.5);
+    animation: pulsoNeonAmarelo 2s infinite alternate;
+}
+
+@keyframes pulsoNeonAmarelo {
+    0% {
+        box-shadow: 0 0 10px rgba(245, 184, 46, 0.65),
+                    0 0 20px rgba(245, 184, 46, 0.35);
+    }
+    100% {
+        box-shadow: 0 0 18px rgba(245, 184, 46, 1),
+                    0 0 36px rgba(245, 184, 46, 0.65);
+    }
 }
 
 .contato-produtos {
