@@ -79,25 +79,29 @@ body {
     position: relative;
     background-color: #f8f3e3;
     border-bottom: 3px solid #e6b85c;
+    width: 100%;
+    max-width: 1100px;
     height: 450px;
+    margin: 0 auto;
     overflow: hidden;
 }
 
 .hero-bg {
     position: absolute;
     top: 0;
-    left: 50%;
-    transform: translateX(-50%);
+    left: 0;
     width: 100%;
-    max-width: 1100px;
     height: 100%;
-    object-fit: cover;
+    object-fit: contain;
+    background-color: #f8f3e3;
     opacity: 0;
-    transition: opacity 0.8s ease-in-out;
+    visibility: hidden;
+    transition: opacity 0.4s ease-in-out;
 }
 
 .hero-bg.active {
     opacity: 1;
+    visibility: visible;
 }
 
 /* --- SEÇÕES GERAIS --- */
@@ -519,6 +523,93 @@ h2 {
 .vr { background-color: #009639; }
 .caju { background-color: #f43b24; }
 
+/* --- AVALIAÇÕES DE CLIENTES --- */
+.avaliacoes {
+    background-color: #fffdf8;
+    border-top: 3px solid #e6b85c;
+}
+
+.subtitulo-avaliacoes {
+    color: #444;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.lista-avaliacoes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1050px;
+    margin: 0 auto 30px auto;
+}
+
+.card-avaliacao {
+    background-color: #ffffff;
+    border: 2px solid #e6b85c;
+    border-radius: 12px;
+    padding: 24px 20px;
+    width: 310px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: left;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card-avaliacao:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 18px rgba(22, 66, 44, 0.16);
+}
+
+.estrelas {
+    color: #f5b82e;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.texto-avaliacao {
+    font-size: 15px;
+    color: #444;
+    line-height: 1.55;
+    font-style: italic;
+    margin-bottom: 14px;
+}
+
+.autor-avaliacao {
+    font-family: 'Playfair Display', serif;
+    font-weight: bold;
+    color: #16422c;
+    font-size: 15px;
+}
+
+.btn-avaliar {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #16422c;
+    color: #f7eed5;
+    border: 2px solid #e6b85c;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 12px 26px;
+    border-radius: 30px;
+    box-shadow: 0px 4px 12px rgba(22, 66, 44, 0.25);
+    transition: 0.3s;
+}
+
+.btn-avaliar:hover {
+    background-color: #216141;
+    transform: translateY(-3px);
+}
+
+/* --- BOTÃO FLUTUANTE WHATSAPP (OCULTO NO COMPUTADOR) --- */
+.whats-flutuante {
+    display: none;
+}
+
 /* --- RODAPÉ --- */
 .rodape {
     background-color: #16422c;
@@ -538,48 +629,73 @@ h2 {
 
 /* --- RESPONSIVIDADE PARA CELULAR --- */
 @media (max-width: 768px) {
+    .topo {
+        position: static;
+        padding: 12px 14px;
+    }
+
     .logo {
-        flex-direction: column;
-        gap: 8px;
+        flex-direction: row;
+        justify-content: center;
+        gap: 10px;
+        margin-bottom: 12px;
     }
 
     .logo img {
-        width: 85px;
+        width: 52px;
     }
 
     .logo h1 {
-        font-size: 24px;
+        font-size: 18px;
+        text-align: left;
+        line-height: 1.2;
     }
 
     .menu {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
         gap: 6px;
+        width: 100%;
     }
 
     .menu a {
-        padding: 8px 12px;
-        font-size: 13px;
+        padding: 8px 4px;
+        font-size: 12px;
+        text-align: center;
+        border-radius: 6px;
+    }
+
+    .menu a:last-child {
+        grid-column: 1 / -1;
     }
 
     .banner {
-        height: 220px;
+        height: auto;
+        aspect-ratio: 16 / 7;
     }
 
     section {
-        scroll-margin-top: 225px;
+        padding: 35px 15px;
+        scroll-margin-top: 20px;
     }
 
     .bloco-lado {
         flex-direction: column;
         text-align: center;
-        gap: 20px;
+        gap: 18px;
     }
 
     .foto-redonda {
-        width: 180px;
-        height: 180px;
+        width: 150px;
+        height: 150px;
     }
 
     .texto-lado {
+        text-align: left;
+        font-size: 15px;
+    }
+
+    .texto-lado h2 {
         text-align: center;
     }
 
@@ -588,14 +704,21 @@ h2 {
         padding: 12px 24px;
     }
 
+    .vitrine-produtos {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
     .item-produto {
-        width: 45%;
-        min-width: 145px;
+        width: 100%;
+        min-width: unset;
+        padding: 12px 8px;
     }
 
     .item-produto img {
-        width: 105px;
-        height: 105px;
+        width: 100px;
+        height: 100px;
     }
 
     .contato-produtos .btn-whats {
@@ -603,8 +726,35 @@ h2 {
         font-size: 16px;
     }
 
-    .card-pagamento {
+    .mapa iframe {
+        height: 240px;
+    }
+
+    .card-pagamento,
+    .card-avaliacao {
         width: 100%;
         max-width: 340px;
+    }
+
+    .whats-flutuante {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: fixed;
+        bottom: 18px;
+        right: 18px;
+        width: 56px;
+        height: 56px;
+        background-color: #25d366;
+        color: #ffffff;
+        font-size: 30px;
+        border-radius: 50%;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        z-index: 999;
+        text-decoration: none;
+    }
+
+    .rodape {
+        padding-bottom: 85px;
     }
 }
