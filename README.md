@@ -48,4 +48,4 @@ projetopadaria/
 
 ## 👩‍💻 Autora
 
-Desenvolvido por **Eduarda Kramer** ([eduardaksantos](https://github.com/eduardaksantos))[cite: 1].
+Desenvolvido por **Eduarda Kramer** ([eduardaksantos](https://github.com/eduardaksantos)
