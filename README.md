@@ -1,6 +1,6 @@
 # 🥖 Mercadinho e Padaria Independência
 
-Site institucional desenvolvido para o **Mercadinho e Padaria Independência**, localizado em **Mauá - SP**. O projeto tem como objetivo apresentar a história do estabelecimento, destacar produtos de padaria e mercearia e facilitar o contacto direto e encomendas dos clientes via WhatsApp[cite: 1, 3, 5].
+Site institucional desenvolvido para o **Mercadinho e Padaria Independência**, localizado em **Mauá - SP**. O projeto tem como objetivo apresentar a história do estabelecimento, destacar produtos de padaria e mercearia e facilitar o contacto direto e encomendas dos clientes via WhatsApp.
 
 ---
 
